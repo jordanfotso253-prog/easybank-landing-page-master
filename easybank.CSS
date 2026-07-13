@@ -13,7 +13,7 @@ overflow-x:hidden;
 
 .container{
 width: 100%;
-margin:auto;
+max-width: 1200px;
 margin:0 auto;
 padding:0 20px;
 }
@@ -26,10 +26,11 @@ top:0;
 z-index:100;
 }
 
-.navbar{
+.nav{
 display:flex;
 justify-content:space-between;
 align-items:center;
+position: relative;
 }
 
 nav ul{
@@ -223,6 +224,8 @@ display:flex;
 justify-content:space-between;
 align-items:flex-start;
 text-align:left;
+gap: 40px;
+padding: 60px 0;
 
 }
 
@@ -239,42 +242,68 @@ margin-bottom:15px;
 
 .social{
 margin-top:20px;
+display:flex ;
+justify-content: center;
+gap: 18px;
+flex-wrap: nowrap;
+}
+
+.logo{
+width: 140px;
+height: auto;
+display: block;
 }
 
 .social a{
 color:white;
-margin-right:10px;
+font: size 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+width: 36px;
+height: 36px;
+border-radius: 50%;
+background: rgba(255,255,255,0.1);
 text-decoration:none;
+transition:background 0.2s;
 }
 
+.social a:hover{
+    background:rgba(255,255,255,0.25) ;
+}
 footer p{
 margin-top:20px;
 color:#bdbec8;
 
-     
 }
 
-/* Mobile Menu */
+/* Mobile Menu*** */
 
-@media (max-width:768px){
+.menu-btn{
+    display:none;
+
+}
+
     @media(max-width:768px){
 
     .menu-btn{
         display:block;
         cursor:pointer;
+        width:30px;
     }
 
     nav{
         display:none;
         position:absolute;
-        top:90px;
+        top:80px;
         left:50%;
         transform:translateX(-50%);
         width:90%;
         background:white;
+        padding: 30px; 
         border-radius:8px;
         padding:35px 0;
-        box-shadow:0 20px 40px rgba(0,0,0,.25);
+        box-shadow:0 20px 40px rgba(0,0,0,.2);
         z-index:1000;
     }
 
@@ -283,12 +312,13 @@ color:#bdbec8;
     }
 
     nav ul{
+        display:flex;
         flex-direction:column;
         align-items:center;
     }
 
     nav ul li{
-        margin:20px 0;
+        margin: 15px 0;
     }
 
     .hero-content{
@@ -313,6 +343,7 @@ color:#bdbec8;
 
     .left p{
         width:90%;
+        font-size: 16px;
     }
 
     .bg{
@@ -326,6 +357,15 @@ color:#bdbec8;
         max-width:420px;
         margin:auto;
     }
+    .feature{
+        text-align: center;
+    }
+    .section-text{
+        margin: auto;
+        margin-bottom: 60px;
+
+    }
+
 
     .feature-grid{
         grid-template-columns:1fr;
@@ -339,6 +379,10 @@ color:#bdbec8;
         align-items:center;
     }
 
+    .articles{
+        text-align: center;
+    }
+
     .article-grid{
         grid-template-columns:1fr;
     }
@@ -349,5 +393,4 @@ color:#bdbec8;
         text-align:center;
         gap:35px;
     }
-}
 }

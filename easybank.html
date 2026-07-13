@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>easybank Landing Page</title>
     <link rel="stylesheet" href="./easybank.CSS">
+    <link rel="stylessheet" href="https://th.bing.com/th/id/OIP.8WIIrs6azrXZ2hPvrPgT_wHaEK?w=329&h=185&c=7&r=0&o=7&pid=1.7&rm=3">
     <link href="" rel="stylesheet">
 </head>
 <body>
@@ -13,13 +14,17 @@
     <img src="images/logo.svg" class="logo">
     <img src="images/icon-hamburger.svg"
          class="menu-btn"
-         onclick="toggleMenu()">
-           <nav id="menu">
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-        <a href="#">Blog</a>
-        <a href="#">Careers</a>
+         onclick="toggleMenu()"
+         alt="menu">
+
+    <nav id="menu">
+           <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+           </ul>
     </nav>
 </div>
     </header>
@@ -151,11 +156,11 @@
             <div>
                 <img src="images/logo.svg" alt="easybank logo">
                 <div class="social">
-                    <a href="#">Facebook</a>
-                    <a href="#">Twitter</a>
-                    <a href="#">Instagram</a>
-                    <a href="#">youtube</a>
-                    <a href="#">pinterest</a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
                 </div>
             </div>
             <div class="links">
@@ -174,7 +179,18 @@
             </div>
         </div>
     </footer>
-</body>
-</html>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("menu");
+            const button = document.querySelector(".menu-btn");
+
+            menu.classList.toggle("active");
+            if(menu.classList.contains("active")) {
+                button.src  = "images/icon-close.svg";
+            }else{
+                button.src = "images/icon-hamburger.svg";
+            }
+        }
+    </script>
 </body>
 </html>
